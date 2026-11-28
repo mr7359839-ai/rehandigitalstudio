@@ -1,0 +1,6 @@
+{
+  "name": "REHAN DIGITAL",
+  "description": "Everything Creators Need, In One Place. Digital marketplace for viral reels bundles, video editing resources, creator packs, and educational tutorials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
